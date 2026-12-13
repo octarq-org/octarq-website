@@ -108,7 +108,7 @@ Add to your project's `.cursor/mcp.json`:
 
 ## Blueprint Assets & Templates
 
-The complete blueprint starter kit is located in the GitHub repository at [`blueprints/autonomous-solopreneur/`](https://github.com/octarq-org/octarq/tree/main/blueprints/autonomous-solopreneur):
+The complete blueprint starter kit is located in the GitHub repository at [`blueprints/autonomous-solopreneur/`](https://github.com/octarq-org/octarq-website/tree/main/blueprints/autonomous-solopreneur):
 
 - **`CLAUDE.md`**: Pre-engineered SOPs and instructions for Claude Code.
 - **`.cursorrules`**: Prompt macros and operational rules for Cursor.
