@@ -1,8 +1,17 @@
 # Octarq website
 
-The public website and documentation for [Octarq](https://github.com/octarq-org/octarq).
-Astro builds both the landing page and the docs. Cloudflare Worker `octarq-docs` serves
+The public documentation site for [Octarq](https://github.com/octarq-org/octarq).
+Astro builds the docs and landing page. Cloudflare Worker `octarq-docs` serves
 `https://docs.octarq.org`.
+
+## Scope
+
+- This repository is the single source of truth for product documentation: start,
+  core features, plugins, architecture, guides, API reference, and `llms.txt`.
+- The commercial site `https://octarq.org` (marketing, pricing, checkout, legal) is
+  built from `octarq-pro/web`. Do not add pricing, checkout, buy, or legal pages here.
+- In-app Help docs are embedded with each plugin or module and stay separate from this site.
+- Full source-of-truth and release-linkage rules live in `octarq-pro/docs/WEBSITE-BOUNDARY.md`.
 
 ## Build
 
