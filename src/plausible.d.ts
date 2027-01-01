@@ -1,8 +1,7 @@
-interface PlausibleOptions {
-  props?: Record<string, string>;
-  callback?: () => void;
+interface UmamiTracker {
+  track: (event: string, data?: Record<string, string>) => void;
 }
 
 interface Window {
-  plausible?: (event: string, options?: PlausibleOptions) => void;
+  umami?: UmamiTracker;
 }

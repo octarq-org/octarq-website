@@ -1,13 +1,6 @@
 ---
-const SRC = "https://plausible.jungley.net/js/script.outbound-links.tagged-events.js";
-const DOMAIN = "docs.octarq.org";
+const SRC = "https://umami.jungley.net/script.js";
+const WEBSITE_ID = "8351cb66-92a7-41b1-b65a-f4453cc740d8";
 ---
 
-<script is:inline defer data-domain={DOMAIN} src={SRC}></script>
-<script is:inline>
-  window.plausible =
-    window.plausible ||
-    function () {
-      (window.plausible.q = window.plausible.q || []).push(arguments);
-    };
-</script>
+<script is:inline defer data-website-id={WEBSITE_ID} src={SRC}></script>
