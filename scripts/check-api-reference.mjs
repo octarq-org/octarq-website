@@ -30,7 +30,7 @@ if (!htmlPath) {
     report("legacy explorer", 'built page still contains the legacy <rapi-doc> markup');
   }
 
-  const FIRST_PARTY_SCRIPT_HOSTS = ["plausible.jungley.net"];
+  const FIRST_PARTY_SCRIPT_HOSTS = ["umami.jungley.net"];
   const externalSrcs = [...html.matchAll(/<script[^>]*\bsrc="(https?:\/\/[^"]+)"/gi)]
     .map((m) => m[1])
     .filter((src) => {

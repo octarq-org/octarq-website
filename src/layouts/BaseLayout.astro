@@ -117,8 +117,7 @@ const llmsUrl = Astro.site
         const target = e.target;
         if (!(target instanceof Element)) return;
         if (!target.closest(".nb-code-copy")) return;
-        window.plausible &&
-          window.plausible("Code Copy", { props: { page: location.pathname } });
+        window.umami?.track("Code Copy", { page: location.pathname });
       });
     </script>
   </body>
